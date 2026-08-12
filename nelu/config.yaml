@@ -1,0 +1,31 @@
+simulation:
+  seed: 42
+  num_users: 100
+  num_nodes: 200
+  area_width_m: 6000
+  area_height_m: 4000
+
+mesh:
+  communication_range: 400
+  packet_loss: 0.05
+  ttl: 12
+  step_seconds: 5
+  max_steps: 400
+  battery_drain_per_tx: 0.4
+  battery_drain_per_rx: 0.1
+
+routing:
+  algorithm: astar
+  flood_block_threshold: 0.5
+
+flood:
+  minor_depth: 0.1
+  moderate_depth: 0.3
+  high_depth: 0.5
+  minor_penalty: 1.5
+  moderate_penalty: 4.0
+  high_penalty: 15.0
+  blocked_penalty: 10000.0
+
+triage:
+  model: random_forest

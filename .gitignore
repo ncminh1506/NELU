@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Simulation build outputs (regenerate via `python -m app.main` and
+# `python -m app.report.generate` / `generate_explainer`) -- see
+# nelu/CLAUDE.md section 21 (do not commit large/regenerable data).
+nelu/experiments/
+
+# Data directories (placeholders per project structure; raw/processed
+# data is not committed)
+nelu/data/raw/*
+nelu/data/processed/*
+nelu/data/osm/*
+nelu/data/flood/*
+nelu/data/synthetic/*
+!nelu/data/**/.gitkeep
+
+# Trained model weights
+nelu/models/**/*.pth
+nelu/models/**/*.pt
+nelu/models/**/*.onnx
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env
+.env
